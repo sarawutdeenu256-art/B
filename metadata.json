@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ThaiWan: Thais in Taiwan Community Hub",
+  "description": "A vibrant community platform for Thais living in Taiwan to share stories, find tips, and get AI-powered assistance for their life abroad.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
